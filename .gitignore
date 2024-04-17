@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+models/*.pkl
+logs/
+.DS_Store
+.pytest_cache/
+mlflow.db
+mlruns/
+data/
+htmlcov/
+.coverage
